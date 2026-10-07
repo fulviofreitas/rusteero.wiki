@@ -19,11 +19,9 @@ library at **v8.0.4**.
 
 ### Install
 
-> 🚧 Not published to crates.io yet. Until then, depend on the git repository.
-
 ```toml
 [dependencies]
-rusteero = { git = "https://github.com/fulviofreitas/rusteero" }
+rusteero = "2"
 ```
 
 <details>
@@ -90,7 +88,7 @@ async fn main() -> Result<(), rusteero::Error> {
 
 | Resource | URL |
 |----------|-----|
-| 📦 crates.io | *not published yet* |
+| 📦 crates.io | <https://crates.io/crates/rusteero> |
 | 📦 GitHub | [fulviofreitas/rusteero](https://github.com/fulviofreitas/rusteero) |
 | 🐛 Issues | [Report a bug](https://github.com/fulviofreitas/rusteero/issues) |
 | 📋 Changelog | [CHANGELOG.md](https://github.com/fulviofreitas/rusteero/blob/master/CHANGELOG.md) |
